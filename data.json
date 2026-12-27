@@ -1,14 +1,14 @@
 {
   "meta": {
     "product": "AeroGov Signal",
-    "generated_at_utc": "2026-12-23 06:41:44",
+    "generated_at_utc": "2026-12-25 07:39:14",
     "total_records": 99,
     "counts_by_source": {
       "Grants.gov": 34,
       "USAspending.gov": 40,
       "Federal Register": 25
     },
-    "total_contract_value_usd": 41616178552.45
+    "total_contract_value_usd": 41617341466.07
   },
   "records": [
     {
@@ -678,7 +678,7 @@
       "agency": "Federal Aviation Administration",
       "identifier": "693KA821F00222",
       "recipient": "HARRIS CORPORATION",
-      "amount_usd": 2367483674.68,
+      "amount_usd": 2368334039.41,
       "open_date": "2021-07-01",
       "close_or_end_date": "2024-09-30",
       "status": "Active Award",
@@ -833,7 +833,7 @@
       "agency": "Department of the Air Force",
       "identifier": "FA880725CB006",
       "recipient": "THE BOEING COMPANY",
-      "amount_usd": 864918603.47,
+      "amount_usd": 865054430.44,
       "open_date": "2025-07-07",
       "close_or_end_date": "2033-12-31",
       "status": "Active Award",
@@ -984,7 +984,7 @@
       "agency": "Defense Contract Management Agency",
       "identifier": "N6134021F0007",
       "recipient": "V2X AEROSPACE LLC",
-      "amount_usd": 615640565.57,
+      "amount_usd": 615382287.49,
       "open_date": "2021-03-03",
       "close_or_end_date": "2027-05-31",
       "status": "Active Award",
@@ -1366,7 +1366,7 @@
       "agency": "Department of the Navy",
       "identifier": "N0017320C2021",
       "recipient": "SPACE GROUND SYSTEM SOLUTIONS, INC.",
-      "amount_usd": 230974582.19,
+      "amount_usd": 231409582.19,
       "open_date": "2020-06-08",
       "close_or_end_date": "2026-09-25",
       "status": "Active Award",
@@ -1396,6 +1396,169 @@
       ],
       "summary": "AWARD OF SATELLITE COMMUNICATION (SATCOM) SUPPORT SERVICES",
       "url": "https://www.usaspending.gov/award/CONT_AWD_W52P1J19C0034_9700_-NONE-_-NONE-"
+    },
+    {
+      "id": "fedreg-2026-26347",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Establishment of Class E Airspace; Peoria, IL",
+      "agency": "Transportation Department, Federal Aviation Administration",
+      "identifier": "2026-26347",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-28",
+      "close_or_end_date": "See Notice",
+      "status": "Rule",
+      "tags": [
+        "Space & Orbital",
+        "Aviation & FAA"
+      ],
+      "summary": "This action corrects a final rule published by the FAA in the Federal Register on October 6, 2026, establishing Class E airspace at OSF St Francis Medical Center Heliport, Peoria, IL. Specifically, this action corrects an inaccurate statement in the preamble made by the FAA in...",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26347/establishment-of-class-e-airspace-peoria-il"
+    },
+    {
+      "id": "fedreg-2026-26287",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "agency": "Transportation Department, Federal Aviation Administration",
+      "identifier": "2026-26287",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-28",
+      "close_or_end_date": "See Notice",
+      "status": "Rule",
+      "tags": [
+        "Aviation & FAA"
+      ],
+      "summary": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 757-200 series airplanes. This AD was prompted by reported crack findings on airplanes with scimitar blended winglets. This AD requires a maintenance records check for existing repairs,...",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes"
+    },
+    {
+      "id": "fedreg-2026-26198",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Airworthiness Directives; Airbus Helicopters",
+      "agency": "Transportation Department, Federal Aviation Administration",
+      "identifier": "2026-26198",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-28",
+      "close_or_end_date": "See Notice",
+      "status": "Rule",
+      "tags": [
+        "Aviation & FAA"
+      ],
+      "summary": "The FAA is adopting a new airworthiness directive (AD) for certain Airbus Helicopters Model H160-B helicopters. This AD was prompted by a report of a deviation from the helicopter's flight path, specifically an unintended loss of height, during flight tests. This AD requires r...",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26198/airworthiness-directives-airbus-helicopters"
+    },
+    {
+      "id": "fedreg-2026-26231",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
+      "agency": "Transportation Department, Federal Aviation Administration",
+      "identifier": "2026-26231",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-23",
+      "close_or_end_date": "See Notice",
+      "status": "Rule",
+      "tags": [
+        "Aviation & FAA"
+      ],
+      "summary": "The FAA is adopting a new airworthiness directive (AD) for all ATR--GIE Avions de Transport R[eacute]gional Model ATR42 and ATR72 airplanes. This AD was prompted by reports of uncommanded nose landing gear (NLG) retraction. This AD requires a leakage test of certain landing ge...",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes"
+    },
+    {
+      "id": "fedreg-2026-26230",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Airworthiness Directives; Bombardier, Inc. Airplanes",
+      "agency": "Transportation Department, Federal Aviation Administration",
+      "identifier": "2026-26230",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-23",
+      "close_or_end_date": "See Notice",
+      "status": "Rule",
+      "tags": [
+        "Aviation & FAA"
+      ],
+      "summary": "The FAA is adopting a new airworthiness directive (AD) for certain Bombardier, Inc., Model BD-700-2A12 airplanes. This AD was prompted by reports of fuel leakage near rib 6 during production pressure testing. An investigation found oversized holes in a certain outboard shear-t...",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26230/airworthiness-directives-bombardier-inc-airplanes"
+    },
+    {
+      "id": "fedreg-2026-26173",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 215 Negotiation",
+      "agency": "Defense Department, Defense Acquisition Regulations System",
+      "identifier": "2026-26173",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-23",
+      "close_or_end_date": "See Notice",
+      "status": "Notice",
+      "tags": [
+        "Defense & DoD"
+      ],
+      "summary": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26173/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-215"
+    },
+    {
+      "id": "fedreg-2026-26172",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS), Occupational Safety and Drug-Free Work Force",
+      "agency": "Defense Department, Defense Acquisition Regulations System",
+      "identifier": "2026-26172",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-23",
+      "close_or_end_date": "See Notice",
+      "status": "Notice",
+      "tags": [
+        "Defense & DoD"
+      ],
+      "summary": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26172/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars"
+    },
+    {
+      "id": "fedreg-2026-26171",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Inspection and Receiving Report",
+      "agency": "Defense Department, Defense Acquisition Regulations System",
+      "identifier": "2026-26171",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-23",
+      "close_or_end_date": "See Notice",
+      "status": "Notice",
+      "tags": [
+        "Defense & DoD"
+      ],
+      "summary": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26171/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars"
+    },
+    {
+      "id": "fedreg-2026-26170",
+      "source": "Federal Register",
+      "signal_type": "Regulatory / RFI",
+      "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 245, Government Property, Related Clauses and Forms",
+      "agency": "Defense Department, Defense Acquisition Regulations System",
+      "identifier": "2026-26170",
+      "recipient": "",
+      "amount_usd": null,
+      "open_date": "2026-12-23",
+      "close_or_end_date": "See Notice",
+      "status": "Notice",
+      "tags": [
+        "Defense & DoD"
+      ],
+      "summary": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26170/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-245"
     },
     {
       "id": "fedreg-2026-26084",
@@ -1691,169 +1854,6 @@
       ],
       "summary": "This final rule finalizes the interim final rule (IFR) published August 1, 2022, which conformed the Department's regulations to section 702 of the National Defense Authorization Act for Fiscal Year 2020 (NDAA 2020). Section 702 amended title 10, United States Code, to require...",
       "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25698/enrollment-fee-payment-methods-under-tricare-prime-and-select-for-retirees-and-their-dependents"
-    },
-    {
-      "id": "fedreg-2026-25644",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Airworthiness Directives; Textron Aviation Inc. (Type Certificate Previously Held by Cessna Aircraft Company) Airplanes",
-      "agency": "Transportation Department, Federal Aviation Administration",
-      "identifier": "2026-25644",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-17",
-      "close_or_end_date": "See Notice",
-      "status": "Proposed Rule",
-      "tags": [
-        "Aviation & FAA"
-      ],
-      "summary": "The FAA proposes to adopt a new airworthiness directive (AD) for all Textron Aviation Inc. (Textron) Model 510 airplanes. This proposed AD was prompted by the manufacturer's revision of the aircraft maintenance manual (AMM) to add the scheduling changes of four initial and rec...",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25644/airworthiness-directives-textron-aviation-inc-type-certificate-previously-held-by-cessna-aircraft"
-    },
-    {
-      "id": "fedreg-2026-25640",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "agency": "Transportation Department, Federal Aviation Administration",
-      "identifier": "2026-25640",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-16",
-      "close_or_end_date": "See Notice",
-      "status": "Proposed Rule",
-      "tags": [
-        "Aviation & FAA"
-      ],
-      "summary": "The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus Helicopters Model AS332C, AS332C1, AS332L, and AS332L1 helicopters. This proposed AD was prompted by an error in one of the maintenance tasks required by the airworthiness limitation section (ALS) of t...",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25640/airworthiness-directives-airbus-helicopters"
-    },
-    {
-      "id": "fedreg-2026-25639",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Airworthiness Directives; Airbus Helicopters",
-      "agency": "Transportation Department, Federal Aviation Administration",
-      "identifier": "2026-25639",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-16",
-      "close_or_end_date": "See Notice",
-      "status": "Proposed Rule",
-      "tags": [
-        "Aviation & FAA"
-      ],
-      "summary": "The FAA proposes to adopt a new airworthiness directive (AD) for certain Airbus Helicopters Model AS350B2, AS350B3, EC130B4, and EC130T2 helicopters. This proposed AD was prompted by reports of damaged tail rotor drive shaft (TRDS) sleeves, which caused excessive wear on the T...",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25639/airworthiness-directives-airbus-helicopters"
-    },
-    {
-      "id": "fedreg-2026-25607",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Notice of Intent To Grant a Joint Ownership Agreement With An Exclusive Patent License",
-      "agency": "Defense Department, Air Force Department",
-      "identifier": "2026-25607",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-16",
-      "close_or_end_date": "See Notice",
-      "status": "Notice",
-      "tags": [
-        "Defense & DoD"
-      ],
-      "summary": "Pursuant to the Bayh-Dole Act and implementing regulations, the Department of the Air Force hereby gives notice of its intent to grant a joint ownership agreement with an Exclusive Patent License to University of Utah having a place of business at 201 S. Presidents Circle, Sal...",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25607/notice-of-intent-to-grant-a-joint-ownership-agreement-with-an-exclusive-patent-license"
-    },
-    {
-      "id": "fedreg-2026-25561",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Amendment of Restricted Area R-5801 and Revocation of R-5803; Chambersburg, PA",
-      "agency": "Transportation Department, Federal Aviation Administration",
-      "identifier": "2026-25561",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-16",
-      "close_or_end_date": "See Notice",
-      "status": "Rule",
-      "tags": [
-        "Defense & DoD",
-        "Aviation & FAA"
-      ],
-      "summary": "This action amends restricted area R-5801 at United States (U.S.) Army, Letterkenny Army Depot (LEAD), Chambersburg, PA by expanding the time of designation for R-5801 to include Saturdays from 0800-1600 local time. This action also adds a controlling agency description to bot...",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25561/amendment-of-restricted-area-r-5801-and-revocation-of-r-5803-chambersburg-pa"
-    },
-    {
-      "id": "fedreg-2026-25557",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Privacy Act of 1974; System of Records",
-      "agency": "Defense Department",
-      "identifier": "2026-25557",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-16",
-      "close_or_end_date": "See Notice",
-      "status": "Notice",
-      "tags": [
-        "Defense & DoD"
-      ],
-      "summary": "In accordance with the Privacy Act of 1974, the DoD is modifying and reissuing a current system of records titled, \"Personnel Vetting Records System,\" DUSDI 02-DoD. This system of records was originally established by the Defense Counterintelligence and Security Agency to coll...",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25557/privacy-act-of-1974-system-of-records"
-    },
-    {
-      "id": "fedreg-2026-25553",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Aviation Rulemaking Advisory Committee; Re-Establishment",
-      "agency": "Transportation Department, Federal Aviation Administration",
-      "identifier": "2026-25553",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-16",
-      "close_or_end_date": "See Notice",
-      "status": "Notice",
-      "tags": [
-        "Aviation & FAA"
-      ],
-      "summary": "FAA announces the re-establishment of ARAC, a Federal advisory committee that works with industry and the public to improve the development of FAA's regulations. The charter will be effective for two years from the date it is filed. The Secretary determined that ARAC is necess...",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25553/aviation-rulemaking-advisory-committee-re-establishment"
-    },
-    {
-      "id": "fedreg-2026-25551",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Notice of Federal Advisory Committee Meeting-Science, Technology and Innovation Board",
-      "agency": "Defense Department",
-      "identifier": "2026-25551",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-16",
-      "close_or_end_date": "See Notice",
-      "status": "Notice",
-      "tags": [
-        "Defense & DoD"
-      ],
-      "summary": "The DoD (referred to herein as \"the Department of War\" or \"DoW\") is publishing this notice to announce that the following Federal Advisory Committee meeting of the Science, Technology, and Innovation Board (STIB) will take place.",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25551/notice-of-federal-advisory-committee-meeting-science-technology-and-innovation-board"
-    },
-    {
-      "id": "fedreg-2026-25537",
-      "source": "Federal Register",
-      "signal_type": "Regulatory / RFI",
-      "title": "Notice of Removal of Designated Chinese Military Company",
-      "agency": "Defense Department",
-      "identifier": "2026-25537",
-      "recipient": "",
-      "amount_usd": null,
-      "open_date": "2026-12-16",
-      "close_or_end_date": "See Notice",
-      "status": "Notice",
-      "tags": [
-        "Defense & DoD"
-      ],
-      "summary": "The Deputy Secretary of Defense has decided to delist the entity listed in the SUPPLEMENTARY INFORMATION section of this notice from the list of Chinese military companies operating in the United States, without prejudice to relisting the company on additional or supplementary...",
-      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25537/notice-of-removal-of-designated-chinese-military-company"
     }
   ]
 }
